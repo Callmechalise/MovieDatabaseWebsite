@@ -1,4 +1,4 @@
-const api_key="cb114119b865c353f18670451274c9fb";
+const api_key = import.meta.env.VITE_TMDB_API_KEY;
 const base_url="https://api.themoviedb.org/3";
 
 export const getPopulars=async()=>
