@@ -1,0 +1,27 @@
+.Favdiv
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+}
+.textdiv
+{
+    width: 100vw; 
+    height: 100vh;
+    /* background-color: blanchedalmond; yo vibe dim*/
+    background: linear-gradient(
+        135deg,
+        #fef3c7,
+        #dbeafe,
+        #e9d5ff
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.textdiv h1
+{
+    margin-top: -20px;
+}
